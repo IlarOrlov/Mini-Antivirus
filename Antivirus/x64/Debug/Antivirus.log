@@ -1,0 +1,3 @@
+﻿  antivirus.c
+E:\My Works\programming\C\My Projects\Antivirus\antivirus.c(225,34): warning C4244: 'initializing': conversion from 'double' to 'long', possible loss of data
+  Antivirus.vcxproj -> E:\My Works\programming\C\My Projects\Antivirus\x64\Debug\Antivirus.exe

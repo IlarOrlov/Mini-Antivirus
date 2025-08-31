@@ -1,0 +1,7 @@
+﻿  antivirus.c
+E:\My Works\programming\C\My Projects\Antivirus\antivirus.c(225,34): warning C4244: 'initializing': conversion from 'double' to 'long', possible loss of data
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 21 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  Antivirus.vcxproj -> E:\My Works\programming\C\My Projects\Antivirus\x64\Release\Antivirus.exe
